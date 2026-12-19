@@ -5,6 +5,12 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [0.0.16] - 2026-12-19
+
+### Changed
+
+- Published from the GitHub organisation `meddleware-hq`: the repository moved, so the release signature, provenance and registry namespace follow. No code change.
+
 ## [0.0.15] - 2026-12-10
 
 - The testnet publication is replaced by a fresh publish linking the new testnet `access_gate` `0xde8318d6…2b93` (`Move.toml` pins the access-gate commit that records it): package `0x6fb041ed…4c67`, new `PolicyConfig`; `Published.toml` and `deployments.json` record it (FU-0244). No source change.
