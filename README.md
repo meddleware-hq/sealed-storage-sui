@@ -116,7 +116,7 @@ used because tags are mutable (`v0.0.1` has already been moved to a different co
 
 ```toml
 [dependencies]
-access_gate = { git = "https://github.com/meddleware-org/access-gate-sui.git", rev = "790695489fc4a7055cb31ce455c670af28f8f3c8" }
+access_gate = { git = "https://github.com/meddleware-hq/access-gate-sui.git", rev = "790695489fc4a7055cb31ce455c670af28f8f3c8" }
 ```
 
 That commit records the testnet publication of `access_gate` `0xd7ddaa94…` (its `Published.toml`), which

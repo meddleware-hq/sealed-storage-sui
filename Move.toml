@@ -25,5 +25,5 @@ license = "0BSD"
 # 2c1e939 is the access-gate commit that records the testnet publication 0xde8318d6… (Published.toml, the v0.0.16 layout,
 # 2026-12-11) this package was published against; Move.lock pins the same commit.
 [dependencies]
-access_gate = { git = "https://github.com/meddleware-org/access-gate-sui.git", rev = "2c1e93938f71dd4560596d06dff3c30bf882129e" }
+access_gate = { git = "https://github.com/meddleware-hq/access-gate-sui.git", rev = "2c1e93938f71dd4560596d06dff3c30bf882129e" }
 

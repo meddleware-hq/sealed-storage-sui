@@ -3,7 +3,7 @@
   "package": "@meddleware/sealed-storage-sui",
   "slug": "sealed-storage",
   "title": "Sealed Storage policies",
-  "repository": "https://github.com/meddleware-org/sealed-storage-sui",
+  "repository": "https://github.com/meddleware-hq/sealed-storage-sui",
   "pages": [
     { "file": "overview.md", "title": "On-chain overview", "sites": ["docs", "dev"] },
     { "file": "user-guide.md", "title": "What the policies allow", "sites": ["docs"] },

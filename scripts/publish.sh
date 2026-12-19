@@ -111,7 +111,7 @@ AG_ORIGINAL=""; AG_PUBLISHED=""
 if [ "$NETWORK" != "localnet" ]; then
   AG_REV=$(sed -n 's/^access_gate = .*rev = "\([0-9a-f]\{40\}\)".*/\1/p' "$PKG_DIR/Move.toml" | head -1)
   [ -n "$AG_REV" ] || { log "ERROR: Move.toml does not pin access_gate to a 40-hex commit (a local or branch dependency cannot be published)."; exit 1; }
-  AG_TOML=$(curl -fsSL --max-time 20 "https://raw.githubusercontent.com/meddleware-org/access-gate-sui/${AG_REV}/Published.toml") \
+  AG_TOML=$(curl -fsSL --max-time 20 "https://raw.githubusercontent.com/meddleware-hq/access-gate-sui/${AG_REV}/Published.toml") \
     || { log "ERROR: could not read access-gate-sui Published.toml at ${AG_REV}."; exit 1; }
   # ag_field <key>: one value from access-gate-sui's Published.toml for this network, read from the text fetched above.
   ag_field() { awk -v s="[published.${NETWORK}]" -v k="$1" '$0==s{f=1;next} /^\[/{f=0} f && $0 ~ "^[[:space:]]*" k "[[:space:]]*="{gsub(/.*= *"|".*/,"");print;exit}' <<<"$AG_TOML"; }

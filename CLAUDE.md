@@ -6,7 +6,7 @@ The **on-chain half of Sealed Storage**: modular [Seal](https://seal-docs.wal.ap
 policies for Sui. A Seal key server releases a decryption key share only if an on-chain
 `seal_approve*` function runs without aborting (evaluated via `dry_run_transaction_block` under the
 requester's address). Its client counterpart is
-[`@meddleware/sealed-storage-client`](https://github.com/meddleware-org/sealed-storage-client) — each Move module here
+[`@meddleware/sealed-storage-client`](https://github.com/meddleware-hq/sealed-storage-client) — each Move module here
 mirrors one client provider 1:1.
 
 ## Architectural invariants
