@@ -64,7 +64,7 @@ sui move test --build-env testnet --coverage && sui move coverage summary   # 41
 bash tests/scripts/ops_scripts_test.sh && bash tests/scripts/transfer_test.sh   # the script tests
 ```
 
-Release: bump `package.json`, push, tag `v<version>`; `npm-publish.yml` re-runs the Move CI on the tagged commit and publishes `Published.toml`, `deployments.json`, the sources and the docs with npm trusted publishing.
+Release: bump `package.json`, push, tag `v<version>`; `npm-publish.yml` reads the green Move CI run of the tagged commit (and runs the Move CI only when there is none), then publishes `Published.toml`, `deployments.json`, the sources and the docs with npm trusted publishing.
 Commit messages: one short line, no body, no trailer.
 
 ## Gotchas
